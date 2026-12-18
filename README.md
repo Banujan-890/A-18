@@ -17,3 +17,4 @@ Compiled Tailwind styles are included. To regenerate them after changing utility
 
 This is a frontend demonstration. Use sample contact details. Bookings and shopping data are local to the browser. No payment, email delivery or real reservation takes place.
 # A18
+# A18-cithra-and-co
